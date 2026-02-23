@@ -5,6 +5,7 @@ import Movie from "./components/Movie";
 import Watchlist from "./components/Watchlist";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Banner from "./components/Banner";
+import Topbanner from "./components/Topbanner";
 
 function App() {
   const [wisthitem, setwishitemlist] = useState([]);
@@ -52,7 +53,8 @@ function App() {
             path="/"
             element={
               <>
-                <Banner />
+                {/* <Banner /> */}
+                <Topbanner/>
                 <Movie
                   wisthitem={wisthitem}
                   addwatchlist={addwatchlist}

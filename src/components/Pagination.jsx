@@ -4,7 +4,7 @@ import left from "/src/left-arrow.png";
 
 function Pagination({ handdleNext, handdlePrev, count }) {
   return (
-    <div className="bg-gray-500 p-5 mt-5 text-center">
+    <div className="bg-pink-500 p-5 mt-5 text-center">
       <button
         className="mr-5 cursor-pointer"
         style={{

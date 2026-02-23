@@ -12,6 +12,7 @@ function Banner() {
         width: "100%",
       }}
     ></div>
+    
   );
 }
 

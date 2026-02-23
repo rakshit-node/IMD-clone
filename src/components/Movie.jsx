@@ -9,15 +9,18 @@ function Movie({addwatchlist,removeWatchlist,wisthitem}) {
    
   const [movies, setmovie] = useState([]);
   const [count, setcount] = useState(1);
-  const handdleNext = () => {
-    if (count == 1) {
+   const handdlePrev = () => {
+     if (count == 1) {
       setcount(1);
+    }else{
+    setcount(count - 1);
     }
+  };
+  const handdleNext = () => {
+   
     setcount(count + 1);
   };
-  const handdlePrev = () => {
-    setcount(count - 1);
-  };
+ 
   useEffect(() => {
     axios
       .get(
